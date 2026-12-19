@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">트립메이트</string>
+    <string name="brand_subtitle">나만의 여행 플래너</string>
+    <string name="local_storage_badge">로컬 저장</string>
+    <string name="action_invite_share">초대/공유</string>
+    <string name="action_backup">백업/공유</string>
+    <string name="action_new_trip">새 여행</string>
+    <string name="tab_itinerary">일정표</string>
+    <string name="tab_expenses">가계부</string>
+    <string name="tab_checklist">체크리스트</string>
+    <string name="tab_reservations">예약/메모</string>
+</resources>

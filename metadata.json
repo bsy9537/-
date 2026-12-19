@@ -1,0 +1,6 @@
+{
+  "name": "트립메이트",
+  "description": "일정표, 동선 지도, 외화 가계부, 1/N 자동 정산, 체크리스트, 예약 메모를 한곳에서 관리하는 로컬 여행 플래너",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
